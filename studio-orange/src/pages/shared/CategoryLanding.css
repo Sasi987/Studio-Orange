@@ -1,0 +1,87 @@
+@import "./pageShell.css";
+
+.category-hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, #f9731640, transparent 37%),
+    linear-gradient(135deg, #262321, #4a3326 58%, #30251f);
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 22px 5%;
+  border-bottom: 1px solid #eee;
+}
+
+.category-tab {
+  padding: 8px 14px;
+  border: 1px solid #eee;
+  border-radius: 999px;
+  color: #555;
+  font-size: 12px;
+  transition: color .18s ease, border-color .18s ease, background .18s ease;
+}
+
+.category-tab:hover,
+.category-tab.active {
+  border-color: var(--orange);
+  background: #fff5ee;
+  color: var(--dark-orange);
+}
+
+.category-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, .75fr);
+  align-items: center;
+  gap: 48px;
+  padding: 64px 7%;
+}
+
+.category-content h2 {
+  margin: 8px 0 16px;
+}
+
+.text-link {
+  color: var(--dark-orange);
+  font-weight: 600;
+}
+
+.category-note {
+  display: grid;
+  min-height: 230px;
+  align-content: center;
+  justify-items: center;
+  padding: 28px;
+  border: 1px solid #f1e7df;
+  background: linear-gradient(145deg, #fff, #fff8f2);
+  text-align: center;
+}
+
+.category-note-mark {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  margin-bottom: 18px;
+  border: 1px solid #f5c29f;
+  border-radius: 50%;
+  color: var(--dark-orange);
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+.category-note p {
+  max-width: 290px;
+  margin: 0;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .category-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    padding: 42px 6%;
+  }
+}

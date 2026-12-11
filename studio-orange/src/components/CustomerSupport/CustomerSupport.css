@@ -1,0 +1,403 @@
+.customer-support {
+  position: static;
+  display: flex;
+}
+
+.customer-support-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.support-quote-launcher {
+  display: inline-flex;
+  min-height: 46px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 16px;
+  border: 1px solid #E5E7EB;
+  border-radius: 999px;
+  background: #fff;
+  color: #252525;
+  box-shadow: 0 5px 18px #1720331a;
+  font: 600 12px/1 Montserrat, Arial, sans-serif;
+  white-space: nowrap;
+  transition: border-color .18s ease, background-color .18s ease, color .18s ease, transform .18s ease;
+}
+
+.support-quote-launcher:hover {
+  transform: translateY(-2px);
+  border-color: #F97316;
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.support-chat-launcher {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  flex: 0 0 62px;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #F97316;
+  color: #fff;
+  box-shadow: 0 8px 24px #EA580C4d;
+  transition: background-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+
+.support-chat-launcher:hover {
+  transform: translateY(-2px) scale(1.03);
+  background: #EA580C;
+  box-shadow: 0 10px 28px #EA580C5c;
+}
+
+.support-chat-launcher svg {
+  width: 27px;
+  height: 27px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.support-chat-launcher[aria-expanded="true"] svg {
+  width: 23px;
+  height: 23px;
+}
+
+.support-chat-launcher:focus-visible,
+.support-quote-launcher:focus-visible {
+  outline: 3px solid #EA580C;
+  outline-offset: 3px;
+}
+
+.support-panel {
+  position: fixed;
+  right: 24px;
+  bottom: 96px;
+  z-index: 1200;
+  display: flex;
+  width: min(380px, calc(100vw - 32px));
+  height: min(620px, calc(100dvh - 120px));
+  min-height: min(420px, calc(100dvh - 110px));
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #E5E7EB;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 24px 70px #17203333;
+  animation: support-panel-in .22s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.support-panel-body {
+  min-height: 0;
+  flex: 1;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #cbd5e1 transparent;
+  scrollbar-width: thin;
+}
+
+.support-panel-body-chat {
+  display: flex;
+  overflow: hidden;
+}
+
+.support-chat-screen {
+  display: flex;
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.support-chat-scroll {
+  min-height: 0;
+  flex: 1;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.support-storage-note {
+  margin: 0;
+  padding: 6px 12px;
+  background: #FFF7ED;
+  color: #9A3412;
+  font-size: 9px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.support-quote-view {
+  padding: 14px 16px 18px;
+}
+
+.support-quote-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.support-quote-heading h2 {
+  margin: 0;
+  color: #252525;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.support-back-button {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid #E5E7EB;
+  border-radius: 50%;
+  background: #fff;
+  color: #252525;
+  font-size: 18px;
+}
+
+.support-back-button:hover {
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.support-quote-caption {
+  margin: 0 0 14px;
+  color: #64748B;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.support-panel .booking-form .form-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 11px;
+}
+
+.support-panel .booking-form label {
+  gap: 5px;
+  font-size: 10px;
+}
+
+.support-panel .booking-form input,
+.support-panel .booking-form textarea {
+  min-height: 38px;
+  padding: 8px 10px;
+  border-radius: 7px;
+  font-size: 11px;
+}
+
+.support-panel .booking-form textarea {
+  min-height: 72px;
+}
+
+.support-panel .booking-form .form-wide {
+  grid-column: auto;
+}
+
+.support-panel .booking-form .form-submit-row {
+  align-items: stretch;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.support-panel .booking-form .form-submit-row .btn,
+.support-panel .booking-form .form-result .btn {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #F97316;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.support-panel .booking-form .form-submit-row .btn:hover,
+.support-panel .booking-form .form-result .btn:hover {
+  background: #EA580C;
+}
+
+.support-panel .booking-form .form-submit-row p {
+  max-width: none;
+  margin: 0;
+  color: #64748B;
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.support-panel .booking-form .form-result {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.support-panel .booking-form .form-result p {
+  margin-bottom: 9px;
+  font-size: 10px;
+}
+
+.support-confirm-backdrop {
+  position: absolute;
+  z-index: 10;
+  inset: 82px 0 0;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: #17203366;
+}
+
+.support-confirm-dialog {
+  width: min(300px, 100%);
+  padding: 21px;
+  border: 1px solid #E5E7EB;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 18px 50px #17203330;
+}
+
+.support-confirm-dialog h2 {
+  margin: 0 0 8px;
+  color: #252525;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.support-confirm-dialog p {
+  margin: 0;
+  color: #64748B;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.support-confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.support-confirm-actions button {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E5E7EB;
+  border-radius: 7px;
+  background: #fff;
+  color: #252525;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.support-confirm-actions button:last-child {
+  border-color: #EA580C;
+  background: #EA580C;
+  color: #fff;
+}
+
+.support-panel button:focus-visible,
+.support-panel a:focus-visible {
+  outline: 2px solid #EA580C;
+  outline-offset: 2px;
+}
+
+@keyframes support-panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .customer-support-actions {
+    gap: 7px;
+  }
+
+  .support-quote-launcher {
+    min-height: 42px;
+    padding: 0 11px;
+    font-size: 10px;
+  }
+
+  .support-chat-launcher {
+    width: 56px;
+    height: 56px;
+    flex-basis: 56px;
+  }
+
+  .support-panel {
+    right: 12px;
+    bottom: calc(82px + env(safe-area-inset-bottom));
+    width: min(380px, calc(100vw - 48px));
+    height: min(650px, calc(100dvh - 104px - env(safe-area-inset-bottom)));
+    min-height: min(380px, calc(100dvh - 104px - env(safe-area-inset-bottom)));
+    border-radius: 18px;
+  }
+
+  .support-header {
+    min-height: 76px;
+    padding: 12px 14px;
+    border-radius: 18px 18px 0 0;
+  }
+
+  .support-confirm-backdrop {
+    top: 76px;
+  }
+}
+
+@media (max-width: 380px) {
+  .customer-support-actions {
+    gap: 5px;
+  }
+
+  .support-quote-launcher {
+    padding: 0 9px;
+    font-size: 9px;
+  }
+
+  .support-chat-launcher {
+    width: 52px;
+    height: 52px;
+    flex-basis: 52px;
+  }
+}
+
+@media (max-width: 640px) and (max-height: 520px) {
+  .support-panel {
+    right: 8px;
+    bottom: max(8px, env(safe-area-inset-bottom));
+    width: calc(100vw - 48px);
+    height: calc(100dvh - 16px - env(safe-area-inset-bottom));
+    min-height: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-quote-launcher,
+  .support-chat-launcher {
+    transition: none;
+  }
+
+  .support-panel {
+    animation: none;
+  }
+}

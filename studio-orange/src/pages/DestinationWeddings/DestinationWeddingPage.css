@@ -1,0 +1,39 @@
+@import "../shared/pageShell.css";
+
+.destination-hero {
+  background:
+    radial-gradient(ellipse at 78% 12%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #24211f, #463328 60%, #29231f);
+}
+
+.destination-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 52px 7% 26px;
+}
+
+.destination-chip {
+  min-width: 128px;
+  padding: 12px 18px;
+  border: 1px solid #eee4dc;
+  background: #fff;
+  text-align: center;
+  transition: border-color .18s ease, color .18s ease, background .18s ease;
+}
+
+.destination-chip:hover,
+.destination-chip.active {
+  border-color: var(--orange);
+  background: #fff5ee;
+  color: var(--dark-orange);
+}
+
+.destination-disclaimer {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 6% 52px;
+  text-align: center;
+  font-size: 12px;
+}

@@ -1,0 +1,10 @@
+.briefcase {
+  display: grid;
+  width: 85px;
+  height: 85px;
+  place-items: center;
+  margin: 0 auto 24px;
+  border-radius: 50%;
+  background: #303030;
+  color: #fff;
+}

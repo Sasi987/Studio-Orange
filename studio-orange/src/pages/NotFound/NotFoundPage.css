@@ -1,0 +1,11 @@
+@import "../shared/pageShell.css";
+
+.not-found-page {
+  display: grid;
+  min-height: 55vh;
+  align-items: center;
+}
+
+.not-found-page .page-empty {
+  padding: 60px 20px;
+}

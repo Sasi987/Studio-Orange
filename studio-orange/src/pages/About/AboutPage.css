@@ -1,0 +1,37 @@
+@import "../shared/pageShell.css";
+
+.about-hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #262321, #4a3326 58%, #30251f);
+}
+
+.about-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  width: min(1050px, 90%);
+  margin: 0 auto;
+  padding: 30px 0 70px;
+}
+
+.about-details > div {
+  padding: 26px;
+  border: 1px solid #eee5de;
+}
+
+.about-details h2 {
+  margin-bottom: 8px;
+  font-size: 25px;
+}
+
+.about-details p {
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .about-details {
+    grid-template-columns: 1fr;
+    padding-bottom: 48px;
+  }
+}

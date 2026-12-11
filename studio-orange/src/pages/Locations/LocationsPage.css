@@ -1,0 +1,59 @@
+@import "../shared/pageShell.css";
+
+.locations-hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #262321, #4a3326 58%, #30251f);
+}
+
+.location-card {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 28px;
+  width: min(900px, 90%);
+  margin: 0 auto;
+  padding: 58px 0 70px;
+}
+
+.location-mark {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  place-items: center;
+  border: 1px solid #f3c7a8;
+  border-radius: 50%;
+  color: var(--dark-orange);
+  font: 500 24px Georgia, serif;
+}
+
+.location-card h2 {
+  margin: 5px 0 12px;
+}
+
+.location-card address {
+  margin-bottom: 24px;
+  color: #777;
+  font-size: 15px;
+  font-style: normal;
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-whatsapp {
+  color: #25844b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .location-card {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 40px 0 56px;
+  }
+}

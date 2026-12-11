@@ -1,0 +1,23 @@
+.traditional {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.traditionalTitle {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 15px;
+  background: #3339;
+  color: #fff;
+  font: 22px Georgia, serif;
+  text-align: center;
+}
+
+.traditionalTitle small {
+  display: block;
+  margin-top: 4px;
+  font: 10px Arial, sans-serif;
+}

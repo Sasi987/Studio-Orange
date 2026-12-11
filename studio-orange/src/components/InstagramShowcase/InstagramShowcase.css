@@ -1,0 +1,40 @@
+.coverflow {
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+  perspective: 1000px;
+}
+
+.cover {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 240px;
+  transform: translate(calc(-50% + var(--offset) * 155px), -50%)
+    scale(calc(1 - var(--distance) * .16));
+  transition: transform .25s;
+}
+
+.cover .media {
+  height: 330px;
+}
+
+.cover .btn {
+  margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+  .coverflow {
+    height: 330px;
+  }
+
+  .cover {
+    width: 170px;
+    transform: translate(calc(-50% + var(--offset) * 90px), -50%)
+      scale(calc(1 - var(--distance) * .16));
+  }
+
+  .cover .media {
+    height: 235px;
+  }
+}

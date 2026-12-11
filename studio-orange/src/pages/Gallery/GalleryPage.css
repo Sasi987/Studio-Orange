@@ -1,0 +1,151 @@
+@import "../shared/pageShell.css";
+
+.gallery-hero {
+  background:
+    radial-gradient(ellipse at 78% 12%, #f9731640, transparent 36%),
+    linear-gradient(135deg, #1d1b1a, #3e3027 65%, #24201d);
+}
+
+.gallery-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  padding: 22px 5%;
+  border-bottom: 1px solid #eee;
+}
+
+.gallery-tab {
+  padding: 7px 12px;
+  border: 1px solid #eee;
+  border-radius: 999px;
+  color: #555;
+  font-size: 11px;
+}
+
+.gallery-tab:hover,
+.gallery-tab.active {
+  border-color: var(--orange);
+  background: #fff5ee;
+  color: var(--dark-orange);
+}
+
+.gallery-empty {
+  display: grid;
+  justify-items: center;
+  padding: 64px 7%;
+  text-align: center;
+}
+
+.gallery-empty-art {
+  display: grid;
+  width: 100%;
+  max-width: 920px;
+  height: clamp(190px, 30vw, 360px);
+  place-items: center;
+  margin-bottom: 30px;
+  background:
+    radial-gradient(ellipse at 50% 120%, #f9731640, transparent 48%),
+    linear-gradient(135deg, #f8f5f2, #eee8e2);
+}
+
+.gallery-empty-art span {
+  color: #c97a45;
+  font: 500 46px Georgia, serif;
+  letter-spacing: 4px;
+}
+
+.gallery-empty h2 {
+  margin-bottom: 10px;
+  font-size: clamp(22px, 2.3vw, 32px);
+}
+
+.gallery-empty p {
+  max-width: 570px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  padding: 40px 6%;
+}
+
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  border: 0;
+  background: #f5f1ed;
+  cursor: zoom-in;
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.03);
+}
+
+.gallery-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #000c;
+}
+
+.lightbox-panel {
+  position: relative;
+  max-width: min(100%, 1100px);
+  max-height: 100%;
+  padding: 16px;
+  background: #fff;
+}
+
+.lightbox-panel img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(100vh - 100px);
+  object-fit: contain;
+}
+
+.lightbox-panel p {
+  margin: 8px 0 0;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 1;
+  width: 38px;
+  height: 38px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #222;
+  font-size: 26px;
+  line-height: 1;
+}
+
+@media (max-width: 760px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    padding: 28px 5%;
+  }
+}
+
+@media (max-width: 430px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}

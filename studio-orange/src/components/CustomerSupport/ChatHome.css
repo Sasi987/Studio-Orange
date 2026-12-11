@@ -1,0 +1,120 @@
+.support-home {
+  padding: 20px 18px 22px;
+}
+
+.support-welcome {
+  margin-bottom: 19px;
+}
+
+.support-welcome-eyebrow {
+  display: block;
+  margin-bottom: 8px;
+  color: #EA580C;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .13em;
+}
+
+.support-welcome h2 {
+  margin: 0 0 5px;
+  color: #252525;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.support-welcome p {
+  margin: 0;
+  color: #64748B;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.support-action-cards {
+  display: grid;
+  gap: 8px;
+}
+
+.support-action-card {
+  display: flex;
+  width: 100%;
+  min-height: 58px;
+  align-items: center;
+  gap: 11px;
+  padding: 9px 10px;
+  border: 1px solid #E5E7EB;
+  border-radius: 11px;
+  background: #fff;
+  color: #252525;
+  text-align: left;
+  transition: border-color .18s ease, background-color .18s ease, transform .18s ease, box-shadow .18s ease;
+}
+
+.support-action-card:hover {
+  transform: translateY(-1px);
+  border-color: #FDBA74;
+  background: #FFF7ED;
+  box-shadow: 0 5px 16px #f9731612;
+}
+
+.support-card-icon {
+  display: grid;
+  width: 35px;
+  height: 35px;
+  flex: 0 0 35px;
+  place-items: center;
+  border-radius: 10px;
+  background: #FFF7ED;
+  color: #EA580C;
+}
+
+.support-card-icon svg {
+  width: 19px;
+  height: 19px;
+}
+
+.support-card-copy {
+  display: grid;
+  min-width: 0;
+  flex: 1;
+  gap: 3px;
+}
+
+.support-card-copy strong {
+  overflow: hidden;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.35;
+  text-overflow: ellipsis;
+}
+
+.support-card-copy small {
+  color: #64748B;
+  font-size: 9px;
+  line-height: 1.35;
+}
+
+.support-card-chevron {
+  color: #EA580C;
+  font-size: 23px;
+  line-height: 1;
+}
+
+.support-home-note {
+  margin: 13px 1px 0;
+  color: #64748B;
+  font-size: 9px;
+  line-height: 1.6;
+}
+
+.support-action-card:focus-visible {
+  outline: 2px solid #EA580C;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .support-action-card {
+    transition: none;
+  }
+}

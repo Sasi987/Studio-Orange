@@ -1,0 +1,96 @@
+.enquiry-form {
+  width: 100%;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.enquiry-form label {
+  display: grid;
+  gap: 7px;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.enquiry-form label > span {
+  display: inline;
+  color: var(--dark-orange);
+}
+
+.enquiry-form input,
+.enquiry-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid #ddd7d2;
+  border-radius: 4px;
+  background: #fff;
+  color: #333;
+  font: 400 14px/1.5 Montserrat, Arial, sans-serif;
+}
+
+.enquiry-form input:focus,
+.enquiry-form textarea:focus {
+  border-color: var(--orange);
+  outline: 2px solid #f9731633;
+}
+
+.enquiry-form textarea {
+  resize: vertical;
+}
+
+.form-wide {
+  grid-column: 1 / -1;
+}
+
+.form-submit-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-top: 24px;
+}
+
+.form-submit-row p {
+  max-width: 440px;
+  margin: 0;
+  font-size: 12px;
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.form-result {
+  margin-top: 24px;
+  padding: 18px;
+  border: 1px solid #f6d2bb;
+  background: #fff8f2;
+}
+
+.form-result p {
+  margin-bottom: 12px;
+  color: #5c4334;
+  font-size: 13px;
+}
+
+@media (max-width: 640px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-wide {
+    grid-column: auto;
+  }
+
+  .form-submit-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

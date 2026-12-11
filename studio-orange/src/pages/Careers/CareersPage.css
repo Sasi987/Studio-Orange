@@ -1,0 +1,27 @@
+@import "../shared/pageShell.css";
+
+.careers-hero {
+  background:
+    radial-gradient(ellipse at 80% 18%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #24211f, #493328 60%, #29231f);
+}
+
+.careers-form-panel {
+  width: min(900px, 90%);
+  margin: 0 auto;
+  padding: 58px 0 72px;
+}
+
+.careers-form-panel h2 {
+  margin-bottom: 10px;
+}
+
+.careers-form-panel > p {
+  max-width: 760px;
+}
+
+@media (max-width: 600px) {
+  .careers-form-panel {
+    padding: 40px 0 56px;
+  }
+}

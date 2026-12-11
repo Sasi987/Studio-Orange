@@ -1,0 +1,7 @@
+@import "../shared/pageShell.css";
+
+.blogs-hero {
+  background:
+    radial-gradient(ellipse at 82% 18%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #262321, #4a3326 58%, #30251f);
+}

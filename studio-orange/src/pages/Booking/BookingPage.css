@@ -1,0 +1,45 @@
+@import "../shared/pageShell.css";
+
+.booking-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse at 82% 18%, #f973163a, transparent 36%),
+    linear-gradient(135deg, #262321, #4a3326 58%, #30251f);
+}
+
+.booking-close {
+  position: absolute;
+  top: 24px;
+  right: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #fff;
+  font-size: 13px;
+}
+
+.booking-close > :first-child,
+.booking-close {
+  line-height: 1;
+}
+
+.booking-close {
+  font-size: 14px;
+}
+
+.booking-close:hover {
+  color: #ffd2b4;
+}
+
+.booking-form-panel {
+  width: min(900px, 90%);
+  margin: 0 auto;
+  padding: 54px 0 70px;
+}
+
+@media (max-width: 600px) {
+  .booking-close {
+    top: 12px;
+    right: 14px;
+  }
+}

@@ -1,0 +1,88 @@
+.track {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.slide {
+  flex: 0 0 31%;
+  scroll-snap-align: start;
+}
+
+.review {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid #ddd;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.review h3 {
+  color: var(--dark-orange);
+}
+
+.avatar {
+  width: 75px;
+  height: 75px;
+  min-height: 0;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  font-size: 9px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.controls button {
+  border: 0;
+  background: none;
+  color: var(--dark-orange);
+  font-size: 30px;
+  line-height: 1;
+}
+
+.controls .dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border-radius: 50%;
+  background: #ddd;
+}
+
+.controls .selected {
+  background: var(--orange);
+}
+
+.photos .track {
+  gap: 5px;
+}
+
+.photos .slide {
+  flex-basis: calc((100% - 20px) / 5);
+}
+
+.photos .media {
+  border-radius: 0;
+}
+
+@media (max-width: 768px) {
+  .slide {
+    flex-basis: 75%;
+  }
+
+  .photos .slide {
+    flex-basis: 45%;
+  }
+}

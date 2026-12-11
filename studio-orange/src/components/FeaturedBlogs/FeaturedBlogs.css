@@ -1,0 +1,24 @@
+.blog {
+  padding: 0;
+  overflow: hidden;
+}
+
+.blog .media {
+  border-radius: 0;
+}
+
+.blog > div {
+  padding: 20px;
+}
+
+.blog .btn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--dark-orange);
+}
+
+.blog p {
+  margin-top: 12px;
+  font-size: 12px;
+}

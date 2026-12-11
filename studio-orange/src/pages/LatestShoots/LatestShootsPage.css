@@ -1,0 +1,24 @@
+@import "../shared/pageShell.css";
+
+.latest-hero {
+  background:
+    radial-gradient(ellipse at 80% 18%, #f9731638, transparent 36%),
+    linear-gradient(135deg, #24211f, #493328 60%, #29231f);
+}
+
+.latest-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 22px;
+  margin-top: 18px;
+}
+
+.latest-tabs a {
+  color: #fff;
+  font-size: 12px;
+}
+
+.latest-tabs a:hover {
+  color: #ffc49f;
+}
